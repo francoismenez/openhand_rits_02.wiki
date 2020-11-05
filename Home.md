@@ -2,7 +2,7 @@
 
 This page provide related files to make a robotic hand in the following picture.
 
-[Three-Fingered Robotic Hand ](https://github.com/francoismenez/openhand_rits_02/blob/master/RMF03M01i_gripper.jpg)
+![](https://github.com/francoismenez/openhand_rits_02/blob/master/RMF03M01i_gripper.jpg)
 
 ### Motion in Youtube
 [Quick link to our youtube](https://youtu.be/OAiBOrJUDmI)
