@@ -1,11 +1,17 @@
 ## Welcome to the openhand_rits_02 wiki!
 
-This page provide related files to make a robotic hand in the following picture.
+This page provides related files to make a robotic hand in the following picture.
 
 ![](https://github.com/francoismenez/openhand_rits_02/blob/master/RMF03M01i_gripper.jpg)
 
 ### Motion in Youtube
 [Quick link to our youtube](https://youtu.be/OAiBOrJUDmI)
+
+### Features
+* Three fingers are driven by one actuator.
+* Each finger has three joints.
+* A coupling motion of the joints is realized by a special gear train mechanism.
+* The robotic hand can be assembled without tools; except the connection between the actuators and gears.
 
 
 ### Manual to assemble the hand
@@ -16,4 +22,4 @@ This page provide related files to make a robotic hand in the following picture.
 
 ### STL files
 [In /STLfiles](https://github.com/francoismenez/openhand_rits_02/blob/main/STLfiles)
-This STL files were optimally designed to print the parts with Afinia 480. Parts printed by other 3D printers might not nicely be assembled.   
+The STL files were optimally designed to print the parts with Afinia 480. Parts printed by other 3D printers might not nicely be assembled.   
