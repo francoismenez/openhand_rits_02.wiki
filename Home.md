@@ -15,11 +15,11 @@ This page provides related files to make a robotic hand in the following picture
 
 
 ### Manual to assemble the hand
-[RM-F03M01_Assembly_RawCS5.pdf](https://github.com/francoismenez/openhand_rits_02/blob/main/RM-F03M01_Assembly_RawCS5.pdf)
+[RM-F03M01_Assembly_RawCS5.pdf](https://github.com/francoismenez/openhand_rits_02/blob/master/RM-F03M01_Assembly_RawCS5.pdf)
 
 ### Parts List
-[PartsList-PramoHand-RM-F03M01.pdf](https://github.com/francoismenez/openhand_rits_02/blob/main/PartsList-PramoHand-RM-F03M01.pdf)
+[PartsList-PramoHand-RM-F03M01.pdf](https://github.com/francoismenez/openhand_rits_02/blob/master/PartsList-PramoHand-RM-F03M01.pdf)
 
 ### STL files
-[In /STLfiles](https://github.com/francoismenez/openhand_rits_02/blob/main/STLfiles)
+[In /STLfiles](https://github.com/francoismenez/openhand_rits_02/blob/master/STLfiles)
 The STL files were optimally designed to print the parts with Afinia 480. Parts printed by other 3D printers might not nicely be assembled.   
